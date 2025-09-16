@@ -19,6 +19,8 @@ namespace AirLine.Models
         public int BD_Month { get; set; }
         public int BD_Day { get; set; }
 
+        public int DepartmentId { get; set; }
+
 
         [ForeignKey("Airline")]
         public int AirlineId { get; set; }

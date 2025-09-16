@@ -1,5 +1,5 @@
-﻿
+﻿using ITI.Data;
 
-using ITI.Data;
 
-ApplicationDbContext dbContext = new ApplicationDbContext();
+
+var _Context = new ApplicationDbContext();
